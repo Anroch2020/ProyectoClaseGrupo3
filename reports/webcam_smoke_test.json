@@ -1,0 +1,13 @@
+{
+  "checkpoint": "models/20261118T023651_418430Z/emotion_cnn_best.pt",
+  "source": 0,
+  "display_mode": "notebook",
+  "width": 640,
+  "max_seconds": 5,
+  "frames": 35,
+  "face_detections": 26,
+  "seconds": 5.083,
+  "average_fps": 6.89,
+  "stop_reason": "limit",
+  "note": "Prueba real mediante el servidor Jupyter local. Incluye captura, detección, inferencia y actualización de la vista inline; no es un benchmark aislado del modelo. La cámara se liberó al finalizar y no se guardaron imágenes."
+}

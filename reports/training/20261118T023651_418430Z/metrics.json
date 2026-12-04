@@ -1,0 +1,95 @@
+{
+  "run_id": "20261118T023651_418430Z",
+  "architecture": "EmotionCNN-v1",
+  "classes": [
+    "angry",
+    "fear",
+    "happy",
+    "sad",
+    "surprise"
+  ],
+  "class_to_index": {
+    "angry": 0,
+    "fear": 1,
+    "happy": 2,
+    "sad": 3,
+    "surprise": 4
+  },
+  "config": {
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 5,
+    "min_delta": 0.001,
+    "threads": 4,
+    "target_val_f1": 0.45,
+    "horizontal_flip_probability": 0.5
+  },
+  "versions": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "sklearn": "1.9.1"
+  },
+  "best_epoch": 20,
+  "epochs_completed": 20,
+  "training_seconds": 999.2567551290012,
+  "manifest_sha256": "b65c36432adc6bd2cf8e345667332adf4b1e76bc8d31d25d02581347e493815a",
+  "preprocessing": {
+    "mode": "RGB",
+    "size": [
+      48,
+      48
+    ],
+    "scale": 127.5,
+    "offset": -1.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.6310975609756098,
+    "macro_f1": 0.6252013790907515,
+    "loss": 0.9318859746785668
+  },
+  "test_metrics": {
+    "accuracy": 0.6279693486590038,
+    "macro_f1": 0.6214223322173809,
+    "loss": 0.9342681560023077
+  },
+  "baseline_validation": {
+    "accuracy": 0.2,
+    "macro_f1": 0.06666666666666667
+  },
+  "baseline_test": {
+    "accuracy": 0.2,
+    "macro_f1": 0.06666666666666667
+  },
+  "beats_baseline_validation": true,
+  "reaches_initial_target": true,
+  "test_by_source": [
+    {
+      "source": "fer2013",
+      "images": 2610,
+      "accuracy": 0.6340996168582376,
+      "macro_f1": 0.6281639572511888
+    },
+    {
+      "source": "human_emotions",
+      "images": 2610,
+      "accuracy": 0.6218390804597701,
+      "macro_f1": 0.6146092393210325
+    }
+  ],
+  "split_sizes": {
+    "train": 19690,
+    "val": 4920,
+    "test": 5220
+  },
+  "limitations": [
+    "No incluye neutral ni disgust.",
+    "Sin separación garantizada por identidad ni detección de todas las imágenes similares.",
+    "Test balanceado de datasets; no mide rendimiento real con webcam.",
+    "Softmax sin calibrar; no interpretar como certeza del estado emocional."
+  ]
+}

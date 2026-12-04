@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "classes": [
+    "angry",
+    "fear",
+    "happy",
+    "sad",
+    "surprise"
+  ],
+  "class_to_index": {
+    "angry": 0,
+    "fear": 1,
+    "happy": 2,
+    "sad": 3,
+    "surprise": 4
+  },
+  "image_size": [
+    48,
+    48
+  ],
+  "image_mode": "RGB",
+  "original_counts": {
+    "fer2013": {
+      "angry": 4953,
+      "disgust": 547,
+      "fear": 5121,
+      "happy": 8989,
+      "neutral": 6198,
+      "sad": 6077,
+      "surprise": 4002
+    },
+    "human_emotions": {
+      "angry": 10148,
+      "fear": 9732,
+      "happy": 18439,
+      "sad": 12553,
+      "surprise": 8227
+    }
+  },
+  "status_counts": {
+    "not_selected_balance": 26474,
+    "selected": 29830,
+    "conflicting_labels": 390,
+    "duplicate": 31547,
+    "excluded_class": 6745
+  },
+  "per_source_per_class": {
+    "train": 1969,
+    "val": 492,
+    "test": 522
+  },
+  "split_totals": {
+    "train": 19690,
+    "val": 4920,
+    "test": 5220
+  },
+  "total_selected": 29830,
+  "deduplication": "SHA-256 de píxeles RGB 48x48; excluye grupos con etiquetas contradictorias; no detecta similitud ni identidad de personas."
+}

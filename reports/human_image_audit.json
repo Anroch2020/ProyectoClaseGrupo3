@@ -1,0 +1,12 @@
+{
+  "source": "human_emotions",
+  "original_modes": {
+    "L": 57758,
+    "RGB": 1338,
+    "RGBA": 3
+  },
+  "original_formats": {
+    "PNG": 57762,
+    "JPEG": 1337
+  }
+}

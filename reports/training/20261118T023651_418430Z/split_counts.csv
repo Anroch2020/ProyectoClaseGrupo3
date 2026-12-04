@@ -1,0 +1,7 @@
+split,source,angry,fear,happy,sad,surprise
+test,fer2013,522,522,522,522,522
+test,human_emotions,522,522,522,522,522
+train,fer2013,1969,1969,1969,1969,1969
+train,human_emotions,1969,1969,1969,1969,1969
+val,fer2013,492,492,492,492,492
+val,human_emotions,492,492,492,492,492
